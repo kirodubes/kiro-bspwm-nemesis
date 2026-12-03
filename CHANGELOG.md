@@ -1,5 +1,25 @@
 # Changelog
 
+## 2026.12.03
+
+### What Changed
+- New testing twin `kiro-bspwm-nemesis` (opt-in, not on any ISO), cloned with full history from
+  production `735155f`. First change: a "Kiro bspwm" login entry that gives a user without the config
+  (made before the edition was installed, or a deleted folder) Kiro's bspwm config;
+  without ~/.config/bspwm/bspwmrc, bspwm starts with no sxhkd and no keybindings: the user is stuck.
+
+### Technical Details
+- `usr/bin/kiro-bspwm-session`: `kiro-seed-config .config/bspwm .config/polybar` (kiro-system-files, guarded),
+  then `exec bspwm "$@"`. `usr/share/xsessions/kiro-bspwm.desktop` runs it.
+- Upstream `/usr/share/xsessions/bspwm.desktop` hidden with `NoDisplay=true`: `usr/bin/kiro-bspwm-hide-upstream-session`, re-run by
+  `usr/share/libalpm/hooks/kiro-bspwm-hide-upstream-session.hook` after bspwm upgrades; the recipe's `.install`
+  hides on install/upgrade and removes the line on uninstall (pattern of the Hyprland editions).
+
+### Files Modified
+- `usr/bin/kiro-bspwm-session`, `usr/bin/kiro-bspwm-hide-upstream-session` (new)
+- `usr/share/xsessions/kiro-bspwm.desktop`, `usr/share/libalpm/hooks/kiro-bspwm-hide-upstream-session.hook` (new)
+- `CLAUDE.md`, `README.md`, `CHANGELOG.md`
+
 ## 2026.10.25
 
 ### Desktops on every monitor
