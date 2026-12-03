@@ -19,6 +19,10 @@
   but the twin's own login entry must start however it got installed (found on picard: twin installed with pacman,
   bspwm missing, so "Kiro bspwm" could not start).
 
+- The wrapper exports `DESKTOP_SESSION=bspwm`: SDDM sets it to the entry's file name (`kiro-bspwm`), and Kiro's
+  scripts key on the plain name (polybar's `launch.sh` chooses the bar by it, the rofi powermenus log out by it). Found
+  on picard: the real login as a second user started bspwm without its bar; with the export the bar comes up.
+
 ### Files Modified
 - `usr/bin/kiro-bspwm-session`, `usr/bin/kiro-bspwm-hide-upstream-session` (new)
 - `usr/share/xsessions/kiro-bspwm.desktop`, `usr/share/libalpm/hooks/kiro-bspwm-hide-upstream-session.hook` (new)

@@ -19,4 +19,8 @@
 
 [ -x /usr/local/bin/kiro-seed-config ] && /usr/local/bin/kiro-seed-config .config/bspwm .config/polybar || true
 
+# SDDM sets DESKTOP_SESSION to this entry's file name (kiro-bspwm); Kiro's scripts key on the plain name
+# (polybar's launch.sh picks the bar by it, the rofi powermenus log out by it). Found on picard: no bar.
+export DESKTOP_SESSION=bspwm
+
 exec bspwm "$@"
