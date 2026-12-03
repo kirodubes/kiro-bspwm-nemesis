@@ -15,6 +15,10 @@
   `usr/share/libalpm/hooks/kiro-bspwm-hide-upstream-session.hook` after bspwm upgrades; the recipe's `.install`
   hides on install/upgrade and removes the line on uninstall (pattern of the Hyprland editions).
 
+- Recipe: `depends` gains `bspwm`, `sxhkd`, `kiro-polybar`, `feh`. Production leaves them to ATT's install list,
+  but the twin's own login entry must start however it got installed (found on picard: twin installed with pacman,
+  bspwm missing, so "Kiro bspwm" could not start).
+
 ### Files Modified
 - `usr/bin/kiro-bspwm-session`, `usr/bin/kiro-bspwm-hide-upstream-session` (new)
 - `usr/share/xsessions/kiro-bspwm.desktop`, `usr/share/libalpm/hooks/kiro-bspwm-hide-upstream-session.hook` (new)
