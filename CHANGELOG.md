@@ -23,6 +23,7 @@
   scripts key on the plain name (polybar's `launch.sh` chooses the bar by it, the rofi powermenus log out by it). Found
   on picard: the real login as a second user started bspwm without its bar; with the export the bar comes up.
 
+- 26.12-02 on picard: real login as a second user without the config, bspwm, sxhkd and the Kiro polybar up.
 ### Files Modified
 - `usr/bin/kiro-bspwm-session`, `usr/bin/kiro-bspwm-hide-upstream-session` (new)
 - `usr/share/xsessions/kiro-bspwm.desktop`, `usr/share/libalpm/hooks/kiro-bspwm-hide-upstream-session.hook` (new)
