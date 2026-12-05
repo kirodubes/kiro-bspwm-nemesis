@@ -88,7 +88,7 @@ super + v
 
 #alacritty
 super + Return
-    alacritty
+    alacritty -o window.opacity=0.85
 
 #Xkill
 super + Escape
@@ -97,7 +97,7 @@ super + Escape
 #Keyboard dependent
 #alacritty
 super + KP_Enter
-	alacritty
+	alacritty -o window.opacity=0.85
 
 #################################################################
 # SUPER + SHIFT KEYS
@@ -191,11 +191,11 @@ ctrl + alt + s
 
 #alacritty
 ctrl + alt + Return
-    alacritty
+    alacritty -o window.opacity=0.85
 
 #alacritty
 ctrl + alt + t
-    alacritty
+    alacritty -o window.opacity=0.85
 
 #Vivaldi
 ctrl + alt + v
@@ -317,7 +317,7 @@ ctrl + shift + Print
 
 #alacritty dropdown
 F12
-    alacritty
+    alacritty -o window.opacity=0.85
 
 
 #################################################################
@@ -380,7 +380,7 @@ super + y
 
 #alacritty
 super + t
-	alacritty
+	alacritty -o window.opacity=0.85
 
 #xkill
 super + shift + Escape

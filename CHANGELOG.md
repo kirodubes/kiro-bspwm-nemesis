@@ -1,5 +1,20 @@
 # Changelog
 
+## 2026.12.05
+
+### What Changed
+- **The terminal is transparent** (Erik on picard): the six terminal keys (Super+Return, Super+T, Super+KP_Enter,
+  Ctrl+Alt+Return, Ctrl+Alt+T, F12) start `alacritty -o window.opacity=0.85`, as in kiro-river. On a KiroTux install
+  there is no Kiro alacritty config (`kiro-dot-files` is not on those ISOs), so the terminal was opaque although
+  fastcompmgr runs.
+
+### Technical Details
+- Only the sxhkd lines that ran plain `alacritty`; the user's own alacritty config still applies for everything
+  else.
+
+### Files Modified
+- `etc/skel/.config/bspwm/sxhkd/sxhkdrc`
+
 ## 2026.12.04
 
 ### What Changed
