@@ -7,6 +7,7 @@
   Ctrl+Alt+Return, Ctrl+Alt+T, F12) start `alacritty -o window.opacity=0.85`, as in kiro-river. On a KiroTux install
   there is no Kiro alacritty config (`kiro-dot-files` is not on those ISOs), so the terminal was opaque although
   fastcompmgr runs.
+- **Terminal keys start plain `alacritty` again** (Erik): `-o window.opacity=0.85` overrode the user's own alacritty config, so an opacity chosen in alacritty-tweak-tool would be ignored. The see-through default now comes from `/etc/alacritty/alacritty.toml` in kiro-system-files, which alacritty reads only when the user has no config.
 
 ### Technical Details
 - Only the sxhkd lines that ran plain `alacritty`; the user's own alacritty config still applies for everything
