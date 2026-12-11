@@ -1,5 +1,17 @@
 # Changelog
 
+## 2026.12.11
+
+### What Changed
+- Brightness keys use `brightnessctl -c backlight` instead of `xbacklight`, which no Kiro package installs; media keys need `playerctl`. The package recipe now depends on both.
+- Mirrored from kiro-bspwm (same change, same day).
+
+### Technical Details
+- `etc/skel/.config/bspwm/sxhkd/sxhkdrc`: XF86MonBrightnessUp/Down → `brightnessctl -c backlight set +10%` / `10%-`. Recipe (KIRO-PKG-BUILD-APPS): `playerctl`, `brightnessctl` added to depends. Same fix as kiro-awesome (23f0793); found while regenerating kirotux-iso-bspwm.
+
+### Files Modified
+- `etc/skel/.config/bspwm/sxhkd/sxhkdrc`
+
 ## 2026.12.10
 
 ### What Changed
